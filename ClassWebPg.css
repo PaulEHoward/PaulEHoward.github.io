@@ -1,0 +1,38 @@
+body  {
+       background-color:#f8f8f8;
+       font-size:9.0pt
+      } 
+table {
+       rules:all;
+      # border-style:double;
+      # border-color:green;
+       border-width:3px;
+       border-collapse:separate;
+       font-size:9.0pt
+      }
+th {
+       border-style:inset;
+       border-width:3px;
+       border-color:black;
+       padding:2px;
+       font-weight:bold;
+       background: #e5e1e6;
+    }
+tr {
+       width:100%
+   }        
+td {
+       border-style:solid;
+       border-width:2px;
+       rules:all;
+       border-color:black;
+       padding:4px
+    }
+qf {
+      color:firebrick;
+      font-weight:900;
+      font-style:normal;
+    } 
+tbody tr:nth-child(even) td, tbody tr.even td{
+       background:#e5ecf9;
+   }
